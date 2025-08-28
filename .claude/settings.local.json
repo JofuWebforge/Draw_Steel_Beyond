@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(C:\\Users\\jdaig\\Downloads/**)",
+      "Bash(mkdir:*)",
+      "Bash(npm install)",
+      "Bash(npm run type-check:*)",
+      "Bash(timeout 10 npm run dev)",
+      "Bash(npm run build:*)",
+      "Bash(python:*)",
+      "Bash(venvScripts:*)",
+      "Bash(pip install:*)",
+      "Bash(\"venv\\Scripts\\pip.exe\" install:*)",
+      "WebSearch",
+      "Bash(claude mcp:*)",
+      "Bash(gh repo clone:*)",
+      "Bash(git clone:*)",
+      "Bash(npm run dev:*)",
+      "Bash(node:*)",
+      "Bash(.venvScriptsactivate.bat)",
+      "Bash(\"venv\\Scripts\\python.exe\" migrate_data.py)",
+      "Bash(\"scripts\\venv\\Scripts\\python.exe\" scriptsmigrate_data.py)",
+      "Bash(\"scripts\\venv\\Scripts\\python.exe\" scripts/migrate_data.py)",
+      "Bash(copy \".env.local\" \".env\")",
+      "Bash(\"venv\\Scripts\\activate.bat\")",
+      "Bash(\"venv\\Scripts\\python.exe\" import_srd_data.py)",
+      "Bash(\"venv\\Scripts\\python.exe\":*)",
+      "Bash(supabase:*)",
+      "Bash(winget install:*)",
+      "Bash(npm install:*)",
+      "Bash(powershell:*)",
+      "Bash(dir:*)",
+      "Bash(npx supabase:*)",
+      "mcp__supabase__apply_migration",
+      "Bash(gh auth:*)",
+      "Bash(git init:*)",
+      "Bash(git config:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

@@ -1,0 +1,3 @@
+# Draw Steel SRD Data Import Dependencies
+supabase==2.13.0
+python-dotenv==1.0.0
